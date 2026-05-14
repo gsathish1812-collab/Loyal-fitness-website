@@ -1,0 +1,309 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://unpkg.com/aos@next/dist/aos.css" />
+    <link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>
+    <link rel="stylesheet" href="style.css">
+    <title>Loyal Fitness</title>
+</head>
+
+<body>
+
+    <!--Header Section Code-->
+    <header>
+        <a href="#home" class="logo">Loyal <span>Fitness</span></a>
+
+        <div class='bx bx-menu' id="menu-icon"></div>
+
+        <ul class="navbar">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#services">Services</a></li>
+            <li><a href="#about">About Us</a></li>
+            <li><a href="#plans">Pricing</a></li>
+            <li><a href="#review">Review</a></li>
+        </ul>
+
+        <div class="top-btn">
+            <a href="#join" class="nav-btn">Join Us</a>
+        </div>
+    </header>
+
+    <!--Home Section-->
+
+    <section class="home" id="home">
+        <div class="home-content" data-aos="zoom-in">
+
+            <h3>Build Your</h3>
+            <h1>Dream Physique</h1>
+            <h3><span class="multiple-text"></span></h3>
+
+            <p>Transform your body and mind with expert trainers,
+                modern equipment, and personalized fitness plans.
+                Your journey to a stronger you starts here.</p>
+
+            <a href="#join" class="btn">Join Us</a>
+
+        </div>
+
+        <div class="home-img" data-aos="zoom-in">
+            <img src="assets/heroImage.png" alt="Home Image">
+        </div>
+
+
+    </section>
+
+    <!--Service Section-->
+
+    <section class="services" id="services">
+        <h2 class="heading" data-aos="zoom-in-down">Our <span>Services</span></h2>
+
+        <div class="services-content " data-aos="zoom-in-up">
+            <div class="row">
+                <img src="assets/image1.jpg" alt="">
+                <h4>Physical Fitness</h4>
+            </div>
+
+            <div class="row">
+                <img src="assets/image2.jpg" alt="">
+                <h4>Weight Gain</h4>
+            </div>
+
+            <div class="row">
+                <img src="assets/image3.jpg" alt="">
+                <h4>Strength Training</h4>
+            </div>
+
+            <div class="row">
+                <img src="assets/image4.jpg" alt="">
+                <h4>Fat Loss</h4>
+            </div>
+
+            <div class="row">
+                <img src="assets/image5.jpg" alt="">
+                <h4>WeightLifting</h4>
+            </div>
+
+            <div class="row">
+                <img src="assets/about.jpg" alt="">
+                <h4>Runing</h4>
+            </div>
+        </div>
+    </section>
+
+    <!--About Section Code-->
+
+    <section class="about" id="about">
+        <div class="about-img" data-aos="zoom-in-down">
+            <img src="assets/about.jpg" alt="">
+        </div>
+
+        <div class="about-content" data-aos="zoom-in-up">
+            <h2 class="heading">Why Choose Us?</h2>
+
+            <p><i class='bx bx-right-arrow-alt'></i> Our diverse membership base creates a friendly and supportive
+                atmosphere where you can make real friends, stay accountable, and keep coming back motivated.</p>
+
+            <p><i class='bx bx-right-arrow-alt'></i> We offer 20+ expert-certified trainers who design personalized
+                workout and diet plans tailored to your body type, fitness level, and specific goals.</p>
+
+            <p><i class='bx bx-right-arrow-alt'></i> Our gym is open 7 days a week from 5 AM to 11 PM, so whether you're
+                an early riser or a night owl, we're always here when you need us.</p>
+
+            <p><i class='bx bx-right-arrow-alt'></i> With cutting-edge equipment, hygienic facilities, dedicated locker
+                rooms, and a juice bar on-site — Royal Fitness gives you everything in one place.</p>
+
+
+            <a href="#join" class="btn">Book a Free Class</a>
+        </div>
+
+    </section>
+
+    <!--Pricing Section Code-->
+
+    <section class="plans" id="plans">
+        <h2 class="heading" data-aos="zoom-in-down">Our <span>Plans</span></h2>
+
+        <div class="plans-content" data-aos="zoom-in-up">
+
+            <div class="box">
+                <h3>BASIC</h3>
+                <h2><span>$100/Month</span></h2>
+                <ul>
+                    <li>Smart Workout Plan</li>
+                    <li>At Home Workout</li>
+                </ul>
+                <a href="#join" onclick="selectPlan('Basic')">
+                    Join Now
+                    <i class='bx bx-right-arrow-alt'></i>
+                </a>
+            </div>
+
+            <div class="box">
+                <h3>PRO</h3>
+                <h2><span>$150/Month</span></h2>
+                <ul>
+                    <li>Pro GYMs</li>
+                    <li>Smart Workout Plan</li>
+                    <li>At Home Workout</li>
+                </ul>
+                <a href="#join" onclick="selectPlan('Pro')">
+                    Join Now
+                    <i class='bx bx-right-arrow-alt'></i>
+                </a>
+            </div>
+
+            <div class="box">
+                <h3>PREMIUM</h3>
+                <h2><span>$300/Month</span></h2>
+                <ul>
+                    <li>ELITE GYMs and Classes</li>
+                    <li>Pro GYMs</li>
+                    <li>Smart Workout Plan</li>
+                    <li>At Home Workout</li>
+                    <li>Personal Training</li>
+                </ul>
+                <a href="#join" onclick="selectPlan('Premium')">
+                    Join Now
+                    <i class='bx bx-right-arrow-alt'></i>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!--Review Section Code-->
+
+
+    <section class="review" id="review">
+        <div class="review-box">
+            <h2 class="heading" data-aos="zoom-in-down">Client <span>Reviews</span></h2>
+
+            <div class="wrapper" data-aos="zoom-in-up">
+                <div class="review-item">
+                    <img src="assets/1.jpg" alt="">
+                    <h2>Karthik Raja</h2>
+                    <div class="rating">
+                        <i class='bx bxs-star' id="star"></i>
+                        <i class='bx bxs-star' id="star"></i>
+                        <i class='bx bxs-star' id="star"></i>
+                        <i class='bx bxs-star' id="star"></i>
+                        <i class='bx bxs-star' id="star"></i>
+                    </div>
+
+                    <p>I lost 18kg in 4 months at Loyal Fitness. The trainers
+                        pushed me beyond my limits and the diet plan they gave
+                        me changed everything. Best gym in Chennai, no doubt!</p>
+
+                </div>
+
+                <div class="review-item">
+                    <img src="assets/2.jpg" alt="">
+                    <h2>Joseph Vijay</h2>
+                    <div class="rating">
+                        <i class='bx bxs-star' id="star"></i>
+                        <i class='bx bxs-star' id="star"></i>
+                        <i class='bx bxs-star' id="star"></i>
+                        <i class='bx bxs-star' id="star"></i>
+                    </div>
+
+                    <p>Great equipment, clean facilities and very
+                        professional staff. I've been coming here for 6 months
+                        and my strength has improved massively. Totally worth it!</p>
+
+                </div>
+
+                <div class="review-item">
+                    <img src="assets/3.jpg" alt="">
+                    <h2>Adithya</h2>
+                    <div class="rating">
+                        <i class='bx bxs-star' id="star"></i>
+                        <i class='bx bxs-star' id="star"></i>
+                        <i class='bx bxs-star' id="star"></i>
+                        <i class='bx bxs-star' id="star"></i>
+                        <i class='bx bxs-star' id="star"></i>
+                    </div>
+
+                    <p>Joined for weight training and ended up transforming
+                        my whole lifestyle. The coaches here genuinely care
+                        about your progress. Highly recommend Loyal Fitness!</p>
+
+                </div>
+
+
+            </div>
+        </div>
+    </section>
+
+    <!-- BMI + JOIN SECTION -->
+
+    <section id="join" style="text-align:center; padding-top:150px;">
+
+        <div class="BMI TITLE" data-aos="zoom-in-down">
+            <h2>BMI <span>Calculator</span></h2>
+
+            <input type="number" id="weight" placeholder="Weight (kg)">
+            <input type="number" id="height" placeholder="Height (cm)">
+            <br><br>
+
+            <div class="cal button"> <button onclick="calculateBMI()">Calculate BMI</button></div>
+            <p id="result"></p>
+        </div>
+
+        <hr style="margin:40px 0;">
+
+        <div class="JOIN TITLE" data-aos="zoom-in-up">
+            <h2>Join <span>Us</span></h2>
+
+
+            <form id="gymForm">
+                <input type="text" id="name" placeholder="Enter Name"><br><br>
+                <input type="email" id="email" placeholder="Enter Email"><br><br>
+                <select id="plan">
+                    <option value="">Select a Plan</option>
+                    <option value="Basic">Basic</option>
+                    <option value="Pro">Pro</option>
+                    <option value="Premium">Premium</option>
+                </select>
+                <select id="trial" name="trial">
+                    <option value="">Free Trial Class? (Optional)</option>
+                    <option value="yes">Yes, I want a free trial class</option>
+                    <option value="no">No, joining directly</option>
+                </select>
+
+                <div class="reg button"><button type="submit">Register</button></div>
+                <div id="formMsg" style="display:none;"></div>
+            </form>
+        </div>
+
+    </section>
+
+    <!--Footer Section Code-->
+
+    <footer class="footer">
+        <div class="social">
+            <a href="#"><i class='bx bxl-facebook'></i></a>
+            <a href="#"><i class='bx bxl-instagram'></i></a>
+            <a href="#"><i class='bx bxl-linkedin'></i></a>
+        </div>
+
+        <p class="copyright">
+            &copy; Loyal Fitness 2026 - All Rights Reserved
+        </p>
+    </footer>
+
+
+
+    <script src="https://unpkg.com/aos@next/dist/aos.js"></script>
+    <script>
+        AOS.init({
+            offset: 300,
+            duration: 1400,
+        });
+    </script>
+    <script src="https://unpkg.com/typed.js@2.1.0/dist/typed.umd.js"></script>
+    <script src="script.js"></script>
+</body>
+
+</html>
